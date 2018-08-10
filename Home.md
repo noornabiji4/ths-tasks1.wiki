@@ -1,4 +1,4 @@
-![](http://thehackingschool.com/images/ths-trans.png)# 
+![](http://thehackingschool.com/images/ths-trans.png)
 
 ***
 
